@@ -1,0 +1,20 @@
+Algorithme Énergie_cinétique 
+variable OA,tA,mS,Va,V2,Ec: reel
+Début
+    afficher('distance entre origine mvt et A:')
+    lire(OA) afficher('m')
+    afficher('temps arrivée en A:')
+    lire(tA) affiche('s')
+    afficher('masse du solide:')
+    lire(mS) afficher('kg')
+    afficher('vitesse en A')
+    lire(Va) afficher('m/s'')
+    Va<-(OA/tA)
+    V2<-Va*Va
+    Ec<-(mS*V2)/2
+    affiche('Résultat:')
+    afficher(EC)
+    afficher( 'Joule')
+    afficher('voilà')
+	
+Fin
